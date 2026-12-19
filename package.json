@@ -1,0 +1,12 @@
+{
+  "name": "stockfish-api",
+  "version": "1.1.0",
+  "description": "HTTP API for Stockfish 19 (auto-downloads the engine)",
+  "main": "server.js",
+  "scripts": {
+    "postinstall": "node server.js --setup",
+    "start": "node server.js"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
