@@ -1,6 +1,0 @@
-{
-  "name": "Trailmates Online",
-  "description": "Real-time online multiplayer 2D adventure. Collect coins, steal loot, team up with friends, climb Ranked tiers, and customize your Trailmate.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
